@@ -1,4 +1,8 @@
-# Claude 清理助手 (Claude Cleanup)
+<p align="center">
+  <img src="doc/icon.svg" width="128" alt="Claude 清理助手图标">
+</p>
+
+<h1 align="center">Claude 清理助手 (Claude Cleanup)</h1>
 
 一个 Windows 桌面小工具，用于**全面检测并清理本机残留的 Claude 桌面端 / Claude Code 相关数据**：应用数据目录、身份凭据、浏览器站点数据、注册表项、环境变量、系统网络残留等。
 
@@ -6,7 +10,7 @@
 
 基于 **Tauri 2 + Vue 3 + Rust**，单文件 exe 约 10 MB，安装包不到 4 MB。
 
-![应用截图](docs/screenshot.png)
+![应用截图](doc/screenshot.png)
 
 ## 功能
 
